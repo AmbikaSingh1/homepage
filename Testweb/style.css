@@ -1,0 +1,87 @@
+.main{
+    background-color:azure;
+    width:100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+}
+.head1{
+    margin-left: 3em;
+}
+.head1 h2{
+    color: cadetblue;
+    font-size: 2em;
+}
+.nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 36em;
+}
+.nav ul li{
+    font-size: 1.5em;
+    font-style: oblique;
+    color: white;
+    padding: 1em;
+
+}
+.nav ul li a:hover{
+    font-style:oblique;
+    font-weight: bold;
+}
+.center{
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height:400%;
+}
+.center .text ul{
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    justify-content: center;
+}
+.center .text ul li{
+    font-size: 2em;
+    color:aquamarine;
+    padding: 0.4em;
+}
+h1{
+    font-weight: bold;
+    font-size: 4em;
+    display: flex;
+    justify-content: center;
+}
+.btn{
+    display: flex;
+    justify-content: center;
+    margin: 2em;
+}
+.btn1{
+    background-color: aliceblue;
+    color: black;
+    font-size: 1em;
+    border-color:aquamarine;
+    border-radius: 4px;
+    padding: 1em;
+    margin-right: 1em;
+}
+
+.btn2{
+    background-color: aliceblue;
+    color: black;
+    font-size: 1em;
+    border-color:aquamarine;
+    border-radius: 4px;
+    padding: 1em;
+}
+a{
+    text-decoration-line: none;
+    color:cadetblue;
+}
